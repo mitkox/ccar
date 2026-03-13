@@ -1,6 +1,6 @@
 # ccar
 
-`ccar` is a Claude Code-native rebuild of Pi `autoresearch`: an autonomous experiment loop that writes session files, benchmarks changes, logs results, and keeps iterating until interrupted.
+`ccar` is a Claude Code native build of `autoresearch`: an autonomous experiment loop that writes session files, benchmarks changes, logs results, and keeps iterating until interrupted.
 
 It is built entirely from Claude Code-native primitives:
 
