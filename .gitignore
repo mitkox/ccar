@@ -1,0 +1,7 @@
+.claude/settings.local.json
+.claude/autoresearch-last-run.json
+.claude/autoresearch-loop.local.md
+autoresearch.md
+autoresearch.sh
+autoresearch.jsonl
+autoresearch.ideas.md

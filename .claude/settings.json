@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PROJECT_DIR}/.claude/hooks/session-start.sh\"",
+            "async": false
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PROJECT_DIR}/.claude/hooks/stop-hook.sh\""
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash -lc 'payload=$(cat); project_dir=$(printf \"%s\" \"$payload\" | jq -r \".workspace.project_dir // empty\"); if [ -n \"$project_dir\" ] && [ -x \"$project_dir/.claude/scripts/statusline.sh\" ]; then printf \"%s\" \"$payload\" | \"$project_dir/.claude/scripts/statusline.sh\"; fi'",
+    "padding": 0
+  }
+}
